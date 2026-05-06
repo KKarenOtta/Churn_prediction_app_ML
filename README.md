@@ -1,4 +1,5 @@
-   # Previsão de Churn
+# Churn_prediction_app_ML
+   ## Previsão de Churn
 
    Este projeto utiliza um modelo de machine learning para prever o churn de clientes.
 
@@ -16,4 +17,4 @@
    2. Instale as dependências com `pip install -r requirements.txt`.
    3. Execute o script de treinamento com `python train_model.py`.
    4. Execute a aplicação com `streamlit run app.py`.
-# Churn_prediction_app_ML
+
